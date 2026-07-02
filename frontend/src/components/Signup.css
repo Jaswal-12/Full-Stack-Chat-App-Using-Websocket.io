@@ -1,0 +1,202 @@
+/* =========================
+   Google Font
+========================= */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* =========================
+   Global
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b, #2563eb);
+  background-size: 300% 300%;
+  animation: gradientMove 10s ease infinite;
+}
+
+/* =========================
+   Main Container
+========================= */
+
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+/* =========================
+   Card
+========================= */
+
+.signup-card {
+  width: 100%;
+  max-width: 470px;
+  background: rgba(30, 41, 59, 0.92);
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 15px 45px rgba(0,0,0,.4);
+}
+
+/* =========================
+   Heading
+========================= */
+
+.signup-card h2 {
+  text-align: center;
+  color: white;
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.signup-subtitle {
+  text-align: center;
+  color: #cbd5e1;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* =========================
+   Labels
+========================= */
+
+.signup-card label {
+  display: block;
+  color: #f8fafc;
+  margin-bottom: 8px;
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* =========================
+   Inputs
+========================= */
+
+.signup-card input,
+.signup-card select {
+  width: 100%;
+  padding: 14px 15px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: #334155;
+  color: white;
+  font-size: 15px;
+  transition: .3s;
+}
+
+.signup-card input::placeholder {
+  color: #94a3b8;
+}
+
+.signup-card input:focus,
+.signup-card select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 12px rgba(59,130,246,.45);
+}
+
+/* =========================
+   Select
+========================= */
+
+.signup-card select {
+  cursor: pointer;
+}
+
+/* =========================
+   Button
+========================= */
+
+.signup-btn {
+  width: 100%;
+  margin-top: 30px;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg,#2563eb,#3b82f6);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.signup-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(37,99,235,.35);
+}
+
+.signup-btn:active {
+  transform: scale(.98);
+}
+
+/* =========================
+   Footer
+========================= */
+
+.signup-footer {
+  margin-top: 25px;
+  text-align: center;
+  color: #cbd5e1;
+  font-size: 15px;
+}
+
+.signup-footer a {
+  color: #60a5fa;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-footer a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   Animation
+========================= */
+
+@keyframes gradientMove {
+
+  0%{
+    background-position:0% 50%;
+  }
+
+  50%{
+    background-position:100% 50%;
+  }
+
+  100%{
+    background-position:0% 50%;
+  }
+
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 600px){
+
+.signup-card{
+  padding:30px 22px;
+}
+
+.signup-card h2{
+  font-size:28px;
+}
+
+.signup-subtitle{
+  font-size:14px;
+}
+
+}
